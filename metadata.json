@@ -1,0 +1,6 @@
+{
+  "name": "Wasalni AI",
+  "description": "Smart University Mobility Platform for Damascus Universities",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

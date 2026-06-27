@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@100..800&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-syria-red: #CE1126;
+  --color-syria-green: #007A3D;
+  --color-syria-black: #000000;
+  
+  --color-accent-orange: #f27d26;
+  --color-wasalni-primary: #050505;
+  --color-wasalni-accent: #f27d26;
+  --color-wasalni-success: #10b981;
+  --color-wasalni-warning: #f27d26;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#e0e0e0] font-sans antialiased selection:bg-orange-500/30 selection:text-white overflow-x-hidden;
+  }
+}
+
+/* Custom transitions and scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f27d26;
+}
+
+/* custom glass-card styles */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03); 
+  border: 1px solid rgba(255, 255, 255, 0.08); 
+  backdrop-filter: blur(10px);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.05); 
+  border-color: rgba(242, 125, 38, 0.3);
+  box-shadow: 0 10px 30px -15px rgba(242, 125, 38, 0.15);
+}
+
+/* Custom animations and styling utilities */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s infinite ease-in-out;
+}
+
